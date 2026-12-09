@@ -1,6 +1,6 @@
 {
 	"name": "mrbd-ui-kit",
-	"version": "0.6.1",
+	"version": "0.6.2",
 	"description": "React component library for Meta Ray-Ban Display web apps",
 	"repository": {
 		"type": "git",
@@ -69,12 +69,12 @@
 		}
 	},
 	"devDependencies": {
-		"@types/react": "^19.3.0",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
-		"next": "^16.4.2",
+		"next": "^16.5.1",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"tsup": "^8.5.1",
+		"tsup": "^9.0.0",
 		"typescript": "^6.0.3"
 	},
 	"keywords": [
@@ -90,8 +90,8 @@
 	"license": "MIT",
 	"dependencies": {
 		"clsx": "^2.1.1",
-		"lucide-react": "^1.47.0",
-		"tailwind-merge": "^3.7.0",
+		"lucide-react": "^1.89.0",
+		"tailwind-merge": "^3.7.3",
 		"tailwindcss-text-box-trim": "^1.0.7"
 	}
 }
